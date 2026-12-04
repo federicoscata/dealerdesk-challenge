@@ -8,7 +8,7 @@ WERROR_FLAGS = -Werror
 endif
 
 SRCS = main.c calc.c dbfile.c screen.c
-HDRS = globals.h calc.h dbfile.h screen.h
+HDRS = globals.h calc.h dbfile.h screen.h version.h
 
 .PHONY: all test test-unit test-golden golden-update test-rollback clean
 
