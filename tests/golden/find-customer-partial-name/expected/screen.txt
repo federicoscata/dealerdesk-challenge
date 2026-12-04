@@ -1,0 +1,73 @@
+[2J[H==============================================================
+  DEALERDESK v2.4                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  4. Fleet / retail customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                Find Customer
+==============================================================
+
+  Name contains : 
+  2008  Greenway Taxis             01632 960702   fleet@greenwaytaxis.example  Retail
+
+  1 match(es)
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.4                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  4. Fleet / retail customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                Find Customer
+==============================================================
+
+  Name contains : 
+
+  0 match(es)
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.4                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  4. Fleet / retail customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: 
+  Goodbye.
