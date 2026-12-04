@@ -10,10 +10,15 @@
 # Scenario directory tests/golden/<name>/:
 #   input.txt, input2.txt, ...  keystrokes, one run each, same data (restarts)
 #   data/                       files copied over the fixture before the runs
+#   REMOVE_FILES                data file names (one per line) deleted before
+#                               the runs
+#   NO_DATA                     start with no data/ directory at all (cannot
+#                               be combined with data/ or REMOVE_FILES)
 #   KNOWN_FAILURE               one-line reason; mismatch reports XFAIL,
 #                               a match reports XPASS (a failure: remove it)
 #   expected/screen.txt, expected/screen2.txt, ...
-#   expected/data/*.dat         data files after the last run
+#   expected/data/*.dat         data files after the last run (absent when
+#                               the program ends with no data/ directory)
 #
 # Screen files capture stdout and stderr. A run that exits non-zero is an
 # error and is never recorded.
@@ -112,11 +117,34 @@ for name in "${scenarios[@]}"; do
         continue
     fi
 
+    if [ -f "$dir/NO_DATA" ] && { [ -d "$dir/data" ] || [ -f "$dir/REMOVE_FILES" ]; }; then
+        error "$name" "NO_DATA cannot be combined with data/ or REMOVE_FILES"
+        continue
+    fi
+
     work=$(mktemp -d) || { echo "golden: mktemp failed" >&2; exit 2; }
-    mkdir -p "$work/run" "$work/actual/data"
-    cp -R "$FIXTURE" "$work/run/data"
-    if [ -d "$dir/data" ]; then
-        cp -R "$dir/data/." "$work/run/data/"
+    mkdir -p "$work/run" "$work/actual"
+    missing=""
+    if [ ! -f "$dir/NO_DATA" ]; then
+        cp -R "$FIXTURE" "$work/run/data"
+        if [ -d "$dir/data" ]; then
+            cp -R "$dir/data/." "$work/run/data/"
+        fi
+        if [ -f "$dir/REMOVE_FILES" ]; then
+            while IFS= read -r f || [ -n "$f" ]; do
+                [ -z "$f" ] && continue
+                if [ -f "$work/run/data/$f" ]; then
+                    rm -f "$work/run/data/$f"
+                else
+                    missing="$missing $f"
+                fi
+            done < "$dir/REMOVE_FILES"
+        fi
+    fi
+    if [ -n "$missing" ]; then
+        error "$name" "REMOVE_FILES names files that do not exist:$missing"
+        cleanup
+        continue
     fi
 
     crashed=""
@@ -142,6 +170,7 @@ for name in "${scenarios[@]}"; do
     fi
 
     if [ -d "$work/run/data" ]; then
+        mkdir -p "$work/actual/data"
         cp -R "$work/run/data/." "$work/actual/data/"
     fi
 

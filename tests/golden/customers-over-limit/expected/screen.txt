@@ -1,0 +1,568 @@
+[2J[H==============================================================
+  DEALERDESK v2.3                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                    Customers
+==============================================================
+
+  ID    NAME                       PHONE          EMAIL                        TYPE
+  -----------------------------------------------------------------------------------
+  2001  Sarah Whitfield            07700 900412   s.whitfield@example.com      Retail
+  2002  Marlow Motors Ltd          01632 960118   buying@marlowmotors.example  Trade
+  2003  David Okafor               07700 900877   dokafor@example.net          Retail
+  2004  Hannah Price               07700 900233   hannah.price@example.org     Retail
+  2005  A1 Car Sales               01632 960455   trade@a1cars.example         Trade
+  2006  Tom Brennan                07700 900650   tbrennan@example.com         Retail
+  2007  Priya Nair                 07700 900931   priya.nair@example.net       Retail
+  2008  Greenway Taxis             01632 960702   fleet@greenwaytaxis.example  Retail
+  2100  Customer 0                 0100           c0@example.com               Retail
+  2101  Customer 1                 0100           c1@example.com               Retail
+  2102  Customer 2                 0100           c2@example.com               Retail
+  2103  Customer 3                 0100           c3@example.com               Retail
+  2104  Customer 4                 0100           c4@example.com               Retail
+  2105  Customer 5                 0100           c5@example.com               Retail
+  2106  Customer 6                 0100           c6@example.com               Retail
+  2107  Customer 7                 0100           c7@example.com               Retail
+  2108  Customer 8                 0100           c8@example.com               Retail
+  2109  Customer 9                 0100           c9@example.com               Retail
+  2110  Customer 10                0100           c10@example.com              Retail
+  2111  Customer 11                0100           c11@example.com              Retail
+  2112  Customer 12                0100           c12@example.com              Retail
+  2113  Customer 13                0100           c13@example.com              Retail
+  2114  Customer 14                0100           c14@example.com              Retail
+  2115  Customer 15                0100           c15@example.com              Retail
+  2116  Customer 16                0100           c16@example.com              Retail
+  2117  Customer 17                0100           c17@example.com              Retail
+  2118  Customer 18                0100           c18@example.com              Retail
+  2119  Customer 19                0100           c19@example.com              Retail
+  2120  Customer 20                0100           c20@example.com              Retail
+  2121  Customer 21                0100           c21@example.com              Retail
+  2122  Customer 22                0100           c22@example.com              Retail
+  2123  Customer 23                0100           c23@example.com              Retail
+  2124  Customer 24                0100           c24@example.com              Retail
+  2125  Customer 25                0100           c25@example.com              Retail
+  2126  Customer 26                0100           c26@example.com              Retail
+  2127  Customer 27                0100           c27@example.com              Retail
+  2128  Customer 28                0100           c28@example.com              Retail
+  2129  Customer 29                0100           c29@example.com              Retail
+  2130  Customer 30                0100           c30@example.com              Retail
+  2131  Customer 31                0100           c31@example.com              Retail
+  2132  Customer 32                0100           c32@example.com              Retail
+  2133  Customer 33                0100           c33@example.com              Retail
+  2134  Customer 34                0100           c34@example.com              Retail
+  2135  Customer 35                0100           c35@example.com              Retail
+  2136  Customer 36                0100           c36@example.com              Retail
+  2137  Customer 37                0100           c37@example.com              Retail
+  2138  Customer 38                0100           c38@example.com              Retail
+  2139  Customer 39                0100           c39@example.com              Retail
+  2140  Customer 40                0100           c40@example.com              Retail
+  2141  Customer 41                0100           c41@example.com              Retail
+  2142  Customer 42                0100           c42@example.com              Retail
+  2143  Customer 43                0100           c43@example.com              Retail
+  2144  Customer 44                0100           c44@example.com              Retail
+  2145  Customer 45                0100           c45@example.com              Retail
+  2146  Customer 46                0100           c46@example.com              Retail
+  2147  Customer 47                0100           c47@example.com              Retail
+  2148  Customer 48                0100           c48@example.com              Retail
+  2149  Customer 49                0100           c49@example.com              Retail
+  2150  Customer 50                0100           c50@example.com              Retail
+  2151  Customer 51                0100           c51@example.com              Retail
+  2152  Customer 52                0100           c52@example.com              Retail
+  2153  Customer 53                0100           c53@example.com              Retail
+  2154  Customer 54                0100           c54@example.com              Retail
+  2155  Customer 55                0100           c55@example.com              Retail
+  2156  Customer 56                0100           c56@example.com              Retail
+  2157  Customer 57                0100           c57@example.com              Retail
+  2158  Customer 58                0100           c58@example.com              Retail
+  2159  Customer 59                0100           c59@example.com              Retail
+  2160  Customer 60                0100           c60@example.com              Retail
+  2161  Customer 61                0100           c61@example.com              Retail
+  2162  Customer 62                0100           c62@example.com              Retail
+  2163  Customer 63                0100           c63@example.com              Retail
+  2164  Customer 64                0100           c64@example.com              Retail
+  2165  Customer 65                0100           c65@example.com              Retail
+  2166  Customer 66                0100           c66@example.com              Retail
+  2167  Customer 67                0100           c67@example.com              Retail
+  2168  Customer 68                0100           c68@example.com              Retail
+  2169  Customer 69                0100           c69@example.com              Retail
+  2170  Customer 70                0100           c70@example.com              Retail
+  2171  Customer 71                0100           c71@example.com              Retail
+  2172  Customer 72                0100           c72@example.com              Retail
+  2173  Customer 73                0100           c73@example.com              Retail
+  2174  Customer 74                0100           c74@example.com              Retail
+  2175  Customer 75                0100           c75@example.com              Retail
+  2176  Customer 76                0100           c76@example.com              Retail
+  2177  Customer 77                0100           c77@example.com              Retail
+  2178  Customer 78                0100           c78@example.com              Retail
+  2179  Customer 79                0100           c79@example.com              Retail
+  2180  Customer 80                0100           c80@example.com              Retail
+  2181  Customer 81                0100           c81@example.com              Retail
+  2182  Customer 82                0100           c82@example.com              Retail
+  2183  Customer 83                0100           c83@example.com              Retail
+  2184  Customer 84                0100           c84@example.com              Retail
+  2185  Customer 85                0100           c85@example.com              Retail
+  2186  Customer 86                0100           c86@example.com              Retail
+  2187  Customer 87                0100           c87@example.com              Retail
+  2188  Customer 88                0100           c88@example.com              Retail
+  2189  Customer 89                0100           c89@example.com              Retail
+  2190  Customer 90                0100           c90@example.com              Retail
+  2191  Customer 91                0100           c91@example.com              Retail
+  2192  Customer 92                0100           c92@example.com              Retail
+  2193  Customer 93                0100           c93@example.com              Retail
+  2194  Customer 94                0100           c94@example.com              Retail
+  2195  Customer 95                0100           c95@example.com              Retail
+  2196  Customer 96                0100           c96@example.com              Retail
+  2197  Customer 97                0100           c97@example.com              Retail
+  2198  Customer 98                0100           c98@example.com              Retail
+  2199  Customer 99                0100           c99@example.com              Retail
+  2200  Customer 100               0100           c100@example.com             Retail
+  2201  Customer 101               0100           c101@example.com             Retail
+  2202  Customer 102               0100           c102@example.com             Retail
+  2203  Customer 103               0100           c103@example.com             Retail
+  2204  Customer 104               0100           c104@example.com             Retail
+  2205  Customer 105               0100           c105@example.com             Retail
+  2206  Customer 106               0100           c106@example.com             Retail
+  2207  Customer 107               0100           c107@example.com             Retail
+  2208  Customer 108               0100           c108@example.com             Retail
+  2209  Customer 109               0100           c109@example.com             Retail
+  2210  Customer 110               0100           c110@example.com             Retail
+  2211  Customer 111               0100           c111@example.com             Retail
+  2212  Customer 112               0100           c112@example.com             Retail
+  2213  Customer 113               0100           c113@example.com             Retail
+  2214  Customer 114               0100           c114@example.com             Retail
+  2215  Customer 115               0100           c115@example.com             Retail
+  2216  Customer 116               0100           c116@example.com             Retail
+  2217  Customer 117               0100           c117@example.com             Retail
+  2218  Customer 118               0100           c118@example.com             Retail
+  2219  Customer 119               0100           c119@example.com             Retail
+  2220  Customer 120               0100           c120@example.com             Retail
+  2221  Customer 121               0100           c121@example.com             Retail
+  2222  Customer 122               0100           c122@example.com             Retail
+  2223  Customer 123               0100           c123@example.com             Retail
+  2224  Customer 124               0100           c124@example.com             Retail
+  2225  Customer 125               0100           c125@example.com             Retail
+  2226  Customer 126               0100           c126@example.com             Retail
+  2227  Customer 127               0100           c127@example.com             Retail
+  2228  Customer 128               0100           c128@example.com             Retail
+  2229  Customer 129               0100           c129@example.com             Retail
+  2230  Customer 130               0100           c130@example.com             Retail
+  2231  Customer 131               0100           c131@example.com             Retail
+  2232  Customer 132               0100           c132@example.com             Retail
+  2233  Customer 133               0100           c133@example.com             Retail
+  2234  Customer 134               0100           c134@example.com             Retail
+  2235  Customer 135               0100           c135@example.com             Retail
+  2236  Customer 136               0100           c136@example.com             Retail
+  2237  Customer 137               0100           c137@example.com             Retail
+  2238  Customer 138               0100           c138@example.com             Retail
+  2239  Customer 139               0100           c139@example.com             Retail
+  2240  Customer 140               0100           c140@example.com             Retail
+  2241  Customer 141               0100           c141@example.com             Retail
+  2242  Customer 142               0100           c142@example.com             Retail
+  2243  Customer 143               0100           c143@example.com             Retail
+  2244  Customer 144               0100           c144@example.com             Retail
+  2245  Customer 145               0100           c145@example.com             Retail
+  2246  Customer 146               0100           c146@example.com             Retail
+  2247  Customer 147               0100           c147@example.com             Retail
+  2248  Customer 148               0100           c148@example.com             Retail
+  2249  Customer 149               0100           c149@example.com             Retail
+  2250  Customer 150               0100           c150@example.com             Retail
+  2251  Customer 151               0100           c151@example.com             Retail
+  2252  Customer 152               0100           c152@example.com             Retail
+  2253  Customer 153               0100           c153@example.com             Retail
+  2254  Customer 154               0100           c154@example.com             Retail
+  2255  Customer 155               0100           c155@example.com             Retail
+  2256  Customer 156               0100           c156@example.com             Retail
+  2257  Customer 157               0100           c157@example.com             Retail
+  2258  Customer 158               0100           c158@example.com             Retail
+  2259  Customer 159               0100           c159@example.com             Retail
+  2260  Customer 160               0100           c160@example.com             Retail
+  2261  Customer 161               0100           c161@example.com             Retail
+  2262  Customer 162               0100           c162@example.com             Retail
+  2263  Customer 163               0100           c163@example.com             Retail
+  2264  Customer 164               0100           c164@example.com             Retail
+  2265  Customer 165               0100           c165@example.com             Retail
+  2266  Customer 166               0100           c166@example.com             Retail
+  2267  Customer 167               0100           c167@example.com             Retail
+  2268  Customer 168               0100           c168@example.com             Retail
+  2269  Customer 169               0100           c169@example.com             Retail
+  2270  Customer 170               0100           c170@example.com             Retail
+  2271  Customer 171               0100           c171@example.com             Retail
+  2272  Customer 172               0100           c172@example.com             Retail
+  2273  Customer 173               0100           c173@example.com             Retail
+  2274  Customer 174               0100           c174@example.com             Retail
+  2275  Customer 175               0100           c175@example.com             Retail
+  2276  Customer 176               0100           c176@example.com             Retail
+  2277  Customer 177               0100           c177@example.com             Retail
+  2278  Customer 178               0100           c178@example.com             Retail
+  2279  Customer 179               0100           c179@example.com             Retail
+  2280  Customer 180               0100           c180@example.com             Retail
+  2281  Customer 181               0100           c181@example.com             Retail
+  2282  Customer 182               0100           c182@example.com             Retail
+  2283  Customer 183               0100           c183@example.com             Retail
+  2284  Customer 184               0100           c184@example.com             Retail
+  2285  Customer 185               0100           c185@example.com             Retail
+  2286  Customer 186               0100           c186@example.com             Retail
+  2287  Customer 187               0100           c187@example.com             Retail
+  2288  Customer 188               0100           c188@example.com             Retail
+  2289  Customer 189               0100           c189@example.com             Retail
+  2290  Customer 190               0100           c190@example.com             Retail
+  2291  Customer 191               0100           c191@example.com             Retail
+  2292  Customer 192               0100           c192@example.com             Retail
+  2293  Customer 193               0100           c193@example.com             Retail
+  2294  Customer 194               0100           c194@example.com             Retail
+  2295  Customer 195               0100           c195@example.com             Retail
+  2296  Customer 196               0100           c196@example.com             Retail
+  2297  Customer 197               0100           c197@example.com             Retail
+  2298  Customer 198               0100           c198@example.com             Retail
+  2299  Customer 199               0100           c199@example.com             Retail
+  2300  Customer 200               0100           c200@example.com             Retail
+  2301  Customer 201               0100           c201@example.com             Retail
+  2302  Customer 202               0100           c202@example.com             Retail
+  2303  Customer 203               0100           c203@example.com             Retail
+  2304  Customer 204               0100           c204@example.com             Retail
+  2305  Customer 205               0100           c205@example.com             Retail
+  2306  Customer 206               0100           c206@example.com             Retail
+  2307  Customer 207               0100           c207@example.com             Retail
+  2308  Customer 208               0100           c208@example.com             Retail
+  2309  Customer 209               0100           c209@example.com             Retail
+  2310  Customer 210               0100           c210@example.com             Retail
+  2311  Customer 211               0100           c211@example.com             Retail
+  2312  Customer 212               0100           c212@example.com             Retail
+  2313  Customer 213               0100           c213@example.com             Retail
+  2314  Customer 214               0100           c214@example.com             Retail
+  2315  Customer 215               0100           c215@example.com             Retail
+  2316  Customer 216               0100           c216@example.com             Retail
+  2317  Customer 217               0100           c217@example.com             Retail
+  2318  Customer 218               0100           c218@example.com             Retail
+  2319  Customer 219               0100           c219@example.com             Retail
+  2320  Customer 220               0100           c220@example.com             Retail
+  2321  Customer 221               0100           c221@example.com             Retail
+  2322  Customer 222               0100           c222@example.com             Retail
+  2323  Customer 223               0100           c223@example.com             Retail
+  2324  Customer 224               0100           c224@example.com             Retail
+  2325  Customer 225               0100           c225@example.com             Retail
+  2326  Customer 226               0100           c226@example.com             Retail
+  2327  Customer 227               0100           c227@example.com             Retail
+  2328  Customer 228               0100           c228@example.com             Retail
+  2329  Customer 229               0100           c229@example.com             Retail
+  2330  Customer 230               0100           c230@example.com             Retail
+  2331  Customer 231               0100           c231@example.com             Retail
+  2332  Customer 232               0100           c232@example.com             Retail
+  2333  Customer 233               0100           c233@example.com             Retail
+  2334  Customer 234               0100           c234@example.com             Retail
+  2335  Customer 235               0100           c235@example.com             Retail
+  2336  Customer 236               0100           c236@example.com             Retail
+  2337  Customer 237               0100           c237@example.com             Retail
+  2338  Customer 238               0100           c238@example.com             Retail
+  2339  Customer 239               0100           c239@example.com             Retail
+  2340  Customer 240               0100           c240@example.com             Retail
+  2341  Customer 241               0100           c241@example.com             Retail
+  2342  Customer 242               0100           c242@example.com             Retail
+  2343  Customer 243               0100           c243@example.com             Retail
+  2344  Customer 244               0100           c244@example.com             Retail
+  2345  Customer 245               0100           c245@example.com             Retail
+  2346  Customer 246               0100           c246@example.com             Retail
+  2347  Customer 247               0100           c247@example.com             Retail
+  2348  Customer 248               0100           c248@example.com             Retail
+  2349  Customer 249               0100           c249@example.com             Retail
+  2350  Customer 250               0100           c250@example.com             Retail
+  2351  Customer 251               0100           c251@example.com             Retail
+  2352  Customer 252               0100           c252@example.com             Retail
+  2353  Customer 253               0100           c253@example.com             Retail
+  2354  Customer 254               0100           c254@example.com             Retail
+  2355  Customer 255               0100           c255@example.com             Retail
+  2356  Customer 256               0100           c256@example.com             Retail
+  2357  Customer 257               0100           c257@example.com             Retail
+  2358  Customer 258               0100           c258@example.com             Retail
+  2359  Customer 259               0100           c259@example.com             Retail
+  2360  Customer 260               0100           c260@example.com             Retail
+  2361  Customer 261               0100           c261@example.com             Retail
+  2362  Customer 262               0100           c262@example.com             Retail
+  2363  Customer 263               0100           c263@example.com             Retail
+  2364  Customer 264               0100           c264@example.com             Retail
+  2365  Customer 265               0100           c265@example.com             Retail
+  2366  Customer 266               0100           c266@example.com             Retail
+  2367  Customer 267               0100           c267@example.com             Retail
+  2368  Customer 268               0100           c268@example.com             Retail
+  2369  Customer 269               0100           c269@example.com             Retail
+  2370  Customer 270               0100           c270@example.com             Retail
+  2371  Customer 271               0100           c271@example.com             Retail
+  2372  Customer 272               0100           c272@example.com             Retail
+  2373  Customer 273               0100           c273@example.com             Retail
+  2374  Customer 274               0100           c274@example.com             Retail
+  2375  Customer 275               0100           c275@example.com             Retail
+  2376  Customer 276               0100           c276@example.com             Retail
+  2377  Customer 277               0100           c277@example.com             Retail
+  2378  Customer 278               0100           c278@example.com             Retail
+  2379  Customer 279               0100           c279@example.com             Retail
+  2380  Customer 280               0100           c280@example.com             Retail
+  2381  Customer 281               0100           c281@example.com             Retail
+  2382  Customer 282               0100           c282@example.com             Retail
+  2383  Customer 283               0100           c283@example.com             Retail
+  2384  Customer 284               0100           c284@example.com             Retail
+  2385  Customer 285               0100           c285@example.com             Retail
+  2386  Customer 286               0100           c286@example.com             Retail
+  2387  Customer 287               0100           c287@example.com             Retail
+  2388  Customer 288               0100           c288@example.com             Retail
+  2389  Customer 289               0100           c289@example.com             Retail
+  2390  Customer 290               0100           c290@example.com             Retail
+  2391  Customer 291               0100           c291@example.com             Retail
+  2392  Customer 292               0100           c292@example.com             Retail
+  2393  Customer 293               0100           c293@example.com             Retail
+  2394  Customer 294               0100           c294@example.com             Retail
+  2395  Customer 295               0100           c295@example.com             Retail
+  2396  Customer 296               0100           c296@example.com             Retail
+  2397  Customer 297               0100           c297@example.com             Retail
+  2398  Customer 298               0100           c298@example.com             Retail
+  2399  Customer 299               0100           c299@example.com             Retail
+  2400  Customer 300               0100           c300@example.com             Retail
+  2401  Customer 301               0100           c301@example.com             Retail
+  2402  Customer 302               0100           c302@example.com             Retail
+  2403  Customer 303               0100           c303@example.com             Retail
+  2404  Customer 304               0100           c304@example.com             Retail
+  2405  Customer 305               0100           c305@example.com             Retail
+  2406  Customer 306               0100           c306@example.com             Retail
+  2407  Customer 307               0100           c307@example.com             Retail
+  2408  Customer 308               0100           c308@example.com             Retail
+  2409  Customer 309               0100           c309@example.com             Retail
+  2410  Customer 310               0100           c310@example.com             Retail
+  2411  Customer 311               0100           c311@example.com             Retail
+  2412  Customer 312               0100           c312@example.com             Retail
+  2413  Customer 313               0100           c313@example.com             Retail
+  2414  Customer 314               0100           c314@example.com             Retail
+  2415  Customer 315               0100           c315@example.com             Retail
+  2416  Customer 316               0100           c316@example.com             Retail
+  2417  Customer 317               0100           c317@example.com             Retail
+  2418  Customer 318               0100           c318@example.com             Retail
+  2419  Customer 319               0100           c319@example.com             Retail
+  2420  Customer 320               0100           c320@example.com             Retail
+  2421  Customer 321               0100           c321@example.com             Retail
+  2422  Customer 322               0100           c322@example.com             Retail
+  2423  Customer 323               0100           c323@example.com             Retail
+  2424  Customer 324               0100           c324@example.com             Retail
+  2425  Customer 325               0100           c325@example.com             Retail
+  2426  Customer 326               0100           c326@example.com             Retail
+  2427  Customer 327               0100           c327@example.com             Retail
+  2428  Customer 328               0100           c328@example.com             Retail
+  2429  Customer 329               0100           c329@example.com             Retail
+  2430  Customer 330               0100           c330@example.com             Retail
+  2431  Customer 331               0100           c331@example.com             Retail
+  2432  Customer 332               0100           c332@example.com             Retail
+  2433  Customer 333               0100           c333@example.com             Retail
+  2434  Customer 334               0100           c334@example.com             Retail
+  2435  Customer 335               0100           c335@example.com             Retail
+  2436  Customer 336               0100           c336@example.com             Retail
+  2437  Customer 337               0100           c337@example.com             Retail
+  2438  Customer 338               0100           c338@example.com             Retail
+  2439  Customer 339               0100           c339@example.com             Retail
+  2440  Customer 340               0100           c340@example.com             Retail
+  2441  Customer 341               0100           c341@example.com             Retail
+  2442  Customer 342               0100           c342@example.com             Retail
+  2443  Customer 343               0100           c343@example.com             Retail
+  2444  Customer 344               0100           c344@example.com             Retail
+  2445  Customer 345               0100           c345@example.com             Retail
+  2446  Customer 346               0100           c346@example.com             Retail
+  2447  Customer 347               0100           c347@example.com             Retail
+  2448  Customer 348               0100           c348@example.com             Retail
+  2449  Customer 349               0100           c349@example.com             Retail
+  2450  Customer 350               0100           c350@example.com             Retail
+  2451  Customer 351               0100           c351@example.com             Retail
+  2452  Customer 352               0100           c352@example.com             Retail
+  2453  Customer 353               0100           c353@example.com             Retail
+  2454  Customer 354               0100           c354@example.com             Retail
+  2455  Customer 355               0100           c355@example.com             Retail
+  2456  Customer 356               0100           c356@example.com             Retail
+  2457  Customer 357               0100           c357@example.com             Retail
+  2458  Customer 358               0100           c358@example.com             Retail
+  2459  Customer 359               0100           c359@example.com             Retail
+  2460  Customer 360               0100           c360@example.com             Retail
+  2461  Customer 361               0100           c361@example.com             Retail
+  2462  Customer 362               0100           c362@example.com             Retail
+  2463  Customer 363               0100           c363@example.com             Retail
+  2464  Customer 364               0100           c364@example.com             Retail
+  2465  Customer 365               0100           c365@example.com             Retail
+  2466  Customer 366               0100           c366@example.com             Retail
+  2467  Customer 367               0100           c367@example.com             Retail
+  2468  Customer 368               0100           c368@example.com             Retail
+  2469  Customer 369               0100           c369@example.com             Retail
+  2470  Customer 370               0100           c370@example.com             Retail
+  2471  Customer 371               0100           c371@example.com             Retail
+  2472  Customer 372               0100           c372@example.com             Retail
+  2473  Customer 373               0100           c373@example.com             Retail
+  2474  Customer 374               0100           c374@example.com             Retail
+  2475  Customer 375               0100           c375@example.com             Retail
+  2476  Customer 376               0100           c376@example.com             Retail
+  2477  Customer 377               0100           c377@example.com             Retail
+  2478  Customer 378               0100           c378@example.com             Retail
+  2479  Customer 379               0100           c379@example.com             Retail
+  2480  Customer 380               0100           c380@example.com             Retail
+  2481  Customer 381               0100           c381@example.com             Retail
+  2482  Customer 382               0100           c382@example.com             Retail
+  2483  Customer 383               0100           c383@example.com             Retail
+  2484  Customer 384               0100           c384@example.com             Retail
+  2485  Customer 385               0100           c385@example.com             Retail
+  2486  Customer 386               0100           c386@example.com             Retail
+  2487  Customer 387               0100           c387@example.com             Retail
+  2488  Customer 388               0100           c388@example.com             Retail
+  2489  Customer 389               0100           c389@example.com             Retail
+  2490  Customer 390               0100           c390@example.com             Retail
+  2491  Customer 391               0100           c391@example.com             Retail
+  2492  Customer 392               0100           c392@example.com             Retail
+  2493  Customer 393               0100           c393@example.com             Retail
+  2494  Customer 394               0100           c394@example.com             Retail
+  2495  Customer 395               0100           c395@example.com             Retail
+  2496  Customer 396               0100           c396@example.com             Retail
+  2497  Customer 397               0100           c397@example.com             Retail
+  2498  Customer 398               0100           c398@example.com             Retail
+  2499  Customer 399               0100           c399@example.com             Retail
+  2500  Customer 400               0100           c400@example.com             Retail
+  2501  Customer 401               0100           c401@example.com             Retail
+  2502  Customer 402               0100           c402@example.com             Retail
+  2503  Customer 403               0100           c403@example.com             Retail
+  2504  Customer 404               0100           c404@example.com             Retail
+  2505  Customer 405               0100           c405@example.com             Retail
+  2506  Customer 406               0100           c406@example.com             Retail
+  2507  Customer 407               0100           c407@example.com             Retail
+  2508  Customer 408               0100           c408@example.com             Retail
+  2509  Customer 409               0100           c409@example.com             Retail
+  2510  Customer 410               0100           c410@example.com             Retail
+  2511  Customer 411               0100           c411@example.com             Retail
+  2512  Customer 412               0100           c412@example.com             Retail
+  2513  Customer 413               0100           c413@example.com             Retail
+  2514  Customer 414               0100           c414@example.com             Retail
+  2515  Customer 415               0100           c415@example.com             Retail
+  2516  Customer 416               0100           c416@example.com             Retail
+  2517  Customer 417               0100           c417@example.com             Retail
+  2518  Customer 418               0100           c418@example.com             Retail
+  2519  Customer 419               0100           c419@example.com             Retail
+  2520  Customer 420               0100           c420@example.com             Retail
+  2521  Customer 421               0100           c421@example.com             Retail
+  2522  Customer 422               0100           c422@example.com             Retail
+  2523  Customer 423               0100           c423@example.com             Retail
+  2524  Customer 424               0100           c424@example.com             Retail
+  2525  Customer 425               0100           c425@example.com             Retail
+  2526  Customer 426               0100           c426@example.com             Retail
+  2527  Customer 427               0100           c427@example.com             Retail
+  2528  Customer 428               0100           c428@example.com             Retail
+  2529  Customer 429               0100           c429@example.com             Retail
+  2530  Customer 430               0100           c430@example.com             Retail
+  2531  Customer 431               0100           c431@example.com             Retail
+  2532  Customer 432               0100           c432@example.com             Retail
+  2533  Customer 433               0100           c433@example.com             Retail
+  2534  Customer 434               0100           c434@example.com             Retail
+  2535  Customer 435               0100           c435@example.com             Retail
+  2536  Customer 436               0100           c436@example.com             Retail
+  2537  Customer 437               0100           c437@example.com             Retail
+  2538  Customer 438               0100           c438@example.com             Retail
+  2539  Customer 439               0100           c439@example.com             Retail
+  2540  Customer 440               0100           c440@example.com             Retail
+  2541  Customer 441               0100           c441@example.com             Retail
+  2542  Customer 442               0100           c442@example.com             Retail
+  2543  Customer 443               0100           c443@example.com             Retail
+  2544  Customer 444               0100           c444@example.com             Retail
+  2545  Customer 445               0100           c445@example.com             Retail
+  2546  Customer 446               0100           c446@example.com             Retail
+  2547  Customer 447               0100           c447@example.com             Retail
+  2548  Customer 448               0100           c448@example.com             Retail
+  2549  Customer 449               0100           c449@example.com             Retail
+  2550  Customer 450               0100           c450@example.com             Retail
+  2551  Customer 451               0100           c451@example.com             Retail
+  2552  Customer 452               0100           c452@example.com             Retail
+  2553  Customer 453               0100           c453@example.com             Retail
+  2554  Customer 454               0100           c454@example.com             Retail
+  2555  Customer 455               0100           c455@example.com             Retail
+  2556  Customer 456               0100           c456@example.com             Retail
+  2557  Customer 457               0100           c457@example.com             Retail
+  2558  Customer 458               0100           c458@example.com             Retail
+  2559  Customer 459               0100           c459@example.com             Retail
+  2560  Customer 460               0100           c460@example.com             Retail
+  2561  Customer 461               0100           c461@example.com             Retail
+  2562  Customer 462               0100           c462@example.com             Retail
+  2563  Customer 463               0100           c463@example.com             Retail
+  2564  Customer 464               0100           c464@example.com             Retail
+  2565  Customer 465               0100           c465@example.com             Retail
+  2566  Customer 466               0100           c466@example.com             Retail
+  2567  Customer 467               0100           c467@example.com             Retail
+  2568  Customer 468               0100           c468@example.com             Retail
+  2569  Customer 469               0100           c469@example.com             Retail
+  2570  Customer 470               0100           c470@example.com             Retail
+  2571  Customer 471               0100           c471@example.com             Retail
+  2572  Customer 472               0100           c472@example.com             Retail
+  2573  Customer 473               0100           c473@example.com             Retail
+  2574  Customer 474               0100           c474@example.com             Retail
+  2575  Customer 475               0100           c475@example.com             Retail
+  2576  Customer 476               0100           c476@example.com             Retail
+  2577  Customer 477               0100           c477@example.com             Retail
+  2578  Customer 478               0100           c478@example.com             Retail
+  2579  Customer 479               0100           c479@example.com             Retail
+  2580  Customer 480               0100           c480@example.com             Retail
+  2581  Customer 481               0100           c481@example.com             Retail
+  2582  Customer 482               0100           c482@example.com             Retail
+  2583  Customer 483               0100           c483@example.com             Retail
+  2584  Customer 484               0100           c484@example.com             Retail
+  2585  Customer 485               0100           c485@example.com             Retail
+  2586  Customer 486               0100           c486@example.com             Retail
+  2587  Customer 487               0100           c487@example.com             Retail
+  2588  Customer 488               0100           c488@example.com             Retail
+  2589  Customer 489               0100           c489@example.com             Retail
+  2590  Customer 490               0100           c490@example.com             Retail
+  2591  Customer 491               0100           c491@example.com             Retail
+
+  500 customer(s)
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.3                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                 Add Customer
+==============================================================
+
+  Customer file is full!
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.3                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: 
+  Goodbye.
