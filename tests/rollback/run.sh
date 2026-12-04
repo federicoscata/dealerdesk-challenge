@@ -11,6 +11,9 @@
 #      customers.dat) and makes a sale (saves invoices.dat).
 #   3. Checks after step 2: customer 2008 is still type F; invoice 50233
 #      keeps fields 1-11 byte for byte (only the fleet breakdown may go).
+#      Known limit: customer 2050 (fleet, empty email) is corrupted by the
+#      original loader, exactly as any record with an empty field was
+#      before this work; the check pins that documented behaviour.
 #   4. This version runs input-new.txt on the result: it reads everything
 #      back, then adds a customer and sells to the fleet customer, so it
 #      saves both files again.
@@ -81,6 +84,8 @@ check "original binary exits normally" "[ $? -eq 0 ]"
 
 check "original binary keeps customer 2008 as type F" \
     "grep -q '^2008|Greenway Taxis|.*|F\$' '$work/run/data/customers.dat'"
+check "known limit (as before this work): original binary loses the fleet type of 2050 (empty email)" \
+    "grep -q '^2050|Fleet No Email|0100|F|R\$' '$work/run/data/customers.dat'"
 check "original binary keeps invoice 50233 amounts (fields 1-11)" \
     "grep -q '^50233|2026-11-20|1003|2008|15995.00|946.90|15048.10|3039.62|205.00|0.00|18292.72' '$work/run/data/invoices.dat'"
 
@@ -93,8 +98,11 @@ check "this version stores the fleet part of its new invoice" \
     "grep -q '^50235|$NEW_TODAY|.*|[0-9.]*|[0-9.]*\$' '$work/run/data/invoices.dat' && [ \$(grep '^50235|' '$work/run/data/invoices.dat' | tr -cd '|' | wc -c) -eq 11 ]"
 
 cp -R "$work/run/data/." "$work/actual/data/"
-sed -i 's/^50234|[0-9-]*|/50234|<today>|/' "$work/actual/data/invoices.dat"
-sed -i 's/\(INVOICE 50234    Date: \)[0-9-]*/\1<today>/' "$work/actual/screen-new.txt"
+replace() {
+    sed "$1" "$2" > "$2.tmp" && mv "$2.tmp" "$2"
+}
+replace 's/^50234|[0-9-]*|/50234|<today>|/' "$work/actual/data/invoices.dat"
+replace 's/\(INVOICE 50234    Date: \)[0-9-]*/\1<today>/' "$work/actual/screen-new.txt"
 
 if [ $update -eq 1 ]; then
     if [ $fail -ne 0 ]; then

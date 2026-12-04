@@ -17,6 +17,9 @@ Run from the repository root (Linux, macOS or WSL):
     make                  build ./dealerdesk
     make test             unit tests + golden-master tests
     make WERROR=1 test    the same, warnings as errors (what CI runs)
+
+The build does not track compiler or flags: after changing CC, WERROR or
+CFLAGS_EXTRA, run `make clean` first.
     make golden-update    re-record golden snapshots (only on purpose)
     make test-rollback    prove the original binary still reads and keeps new data
     make rollback-update  re-record the rollback snapshots (only on purpose)
@@ -65,8 +68,7 @@ Every claim about code, data or numbers that goes into a commit message,
 
 1. Propose the change and why; the human approves.
 2. Implement it in small steps (one logical change per commit).
-3. `make WERROR=1 test` must be green (plain `make test` until compiler
-   warnings are fixed in plan Task 5). Bugs are shown first with a golden
+3. `make clean && make WERROR=1 test && make test-rollback` must be green. Bugs are shown first with a golden
    scenario marked `KNOWN_FAILURE` (the suite stays green), then fixed in the
    next commit, which removes the marker.
 4. Run the `quality-reviewer` and `regression-checker` agents in parallel on

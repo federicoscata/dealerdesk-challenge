@@ -34,9 +34,10 @@
   2006  Tom Brennan                07700 900650   tbrennan@example.com         Retail
   2007  Priya Nair                 07700 900931   priya.nair@example.net       Retail
   2008  Greenway Taxis             01632 960702   fleet@greenwaytaxis.example  Fleet
+  2050  Fleet No Email             0100           F                            Retail
   2009  Rollback Check             0100           rc@example.com               Retail
 
-  9 customer(s)
+  10 customer(s)
 
   Press ENTER to continue...[2J[H==============================================================
   DEALERDESK v2.4                                    Customers
