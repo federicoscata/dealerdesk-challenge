@@ -1,0 +1,308 @@
+[2J[H==============================================================
+  DEALERDESK v2.3                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                    Customers
+==============================================================
+
+  ID    NAME                       PHONE          EMAIL                        TYPE
+  -----------------------------------------------------------------------------------
+  2001  Sarah Whitfield            07700 900412   s.whitfield@example.com      Retail
+  2002  Marlow Motors Ltd          01632 960118   buying@marlowmotors.example  Trade
+  2003  David Okafor               07700 900877   dokafor@example.net          Retail
+  2004  Hannah Price               07700 900233   hannah.price@example.org     Retail
+  2005  A1 Car Sales               01632 960455   trade@a1cars.example         Trade
+  2006  Tom Brennan                07700 900650   tbrennan@example.com         Retail
+  2007  Priya Nair                 07700 900931   priya.nair@example.net       Retail
+  2008  Greenway Taxis             01632 960702   fleet@greenwaytaxis.example  Retail
+  2060  Lead Bar                   0100           lb@example.com               Trade
+
+  9 customer(s)
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.3                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                        Stock
+==============================================================
+
+  1. List stock
+  2. List all vehicles (incl. sold)
+  3. Add vehicle
+  4. Find by plate
+  5. Change price
+  6. Reserve / release vehicle
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                 All Vehicles
+==============================================================
+
+  ID    PLATE      MAKE         MODEL                  YEAR    MILES      PRICE  STATUS
+  ----------------------------------------------------------------------------------
+  1001  LK19 XRT   Ford         Fiesta 1.0 EcoBoost Ze 2019    38210   10495.00  SOLD
+  1002  yf20 hbn   Vauxhall     Corsa 1.2 SE           2020    21455   10995.00  IN STOCK
+  1003  BD68 KWP   Volkswagen   Golf 1.5 TSI Life      2018    52300   15995.00  IN STOCK
+  1004  WR21 OLC   Toyota       Yaris 1.5 Hybrid Icon  2021    14890   16750.00  IN STOCK
+  1005  ma17 zzt   BMW          320d M Sport           2017    67400   15450.00  IN STOCK
+  1006  SN70 FGE   Nissan       Qashqai 1.3 DIG-T N-Co 2020    29870   18995.00  RESERVED
+  1007  GJ19 VLA   Skoda        Octavia Estate 2.0 TDI 2019    71200   12750.00  IN STOCK
+  1008  KX21 BUY   Kia          Sportage 1.6 GDi 3     2021     9850   25495.00  IN STOCK
+  1009  DE18 PQR   Peugeot      308 1.2 PureTech Allur 2018    44100    9295.00  SOLD
+  1010  hn69 aab   Renault      Clio 1.0 TCe Iconic    2019    33020    9750.00  IN STOCK
+  1011  PO21 MMV   Hyundai      Tucson 1.6 T-GDi SE    2021    18760   22995.00  IN STOCK
+  1012  EF66 TRX   Mercedes-Benz C220d AMG Line         2016    88400   13495.00  SOLD
+  1050  AB12 CDE   Ford         Ka                     2010     1000    1500.00  IN STOCK
+
+  13 vehicle(s)
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.3                                        Stock
+==============================================================
+
+  1. List stock
+  2. List all vehicles (incl. sold)
+  3. Add vehicle
+  4. Find by plate
+  5. Change price
+  6. Reserve / release vehicle
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                            Reserve / Release
+==============================================================
+
+  Vehicle ID : 
+  Vehicle 1050 is now RESERVED.
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.3                                        Stock
+==============================================================
+
+  1. List stock
+  2. List all vehicles (incl. sold)
+  3. Add vehicle
+  4. Find by plate
+  5. Change price
+  6. Reserve / release vehicle
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                     Invoices
+==============================================================
+
+  1. List invoices
+  2. View invoice
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                     Invoices
+==============================================================
+
+  NO     DATE       VEH    CUSTOMER                          TOTAL
+  ----------------------------------------------------------------
+  50230  2021-02-11 1009   David Okafor                    9331.30
+  50231  2021-03-02 1012   Marlow Motors Ltd              14809.60
+  50232  2021-03-29 1001   Greenway Taxis                 11821.48
+  50241  2021-04-02 1002   Sarah Whitfield                13429.00
+
+  4 invoice(s)
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.3                                     Invoices
+==============================================================
+
+  1. List invoices
+  2. View invoice
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                 View Invoice
+==============================================================
+
+  Invoice no : 
+  INVOICE 50241    Date: 2021-04-02
+  ----------------------------------------------
+  Customer : Sarah Whitfield
+  Vehicle  : yf20 hbn Vauxhall Corsa 1.2 SE
+  ----------------------------------------------
+  List price                   10995.00
+  Discounts                       -0.00
+  Net price                    10995.00
+  Fees                           205.00
+  VAT                           2229.00
+  ==============================================
+  TOTAL                        13429.00
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.3                                     Invoices
+==============================================================
+
+  1. List invoices
+  2. View invoice
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                        Quote
+==============================================================
+
+  Vehicle ID  :   Customer ID :   Discount %  :   Trade-in    : 
+  QUOTATION (valid 7 days)
+  ----------------------------------------------
+  Customer : Lead Bar (Trade)
+  Vehicle  : AB12 CDE Ford Ka
+  ----------------------------------------------
+  List price                    1500.00
+  Trade discount                -150.00
+  Net price                     1350.00
+  Delivery                       150.00
+  VAT 20%                        300.00
+  Registration fee                55.00
+  ==============================================
+  TOTAL                         1855.00
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.3                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                 Sell Vehicle
+==============================================================
+
+  Vehicle ID  :   Customer ID :   Discount %  :   Trade-in    : 
+  INVOICE PREVIEW
+  ----------------------------------------------
+  Customer : Lead Bar (Trade)
+  Vehicle  : BD68 KWP Volkswagen Golf 1.5 TSI Life
+  ----------------------------------------------
+  List price                   15995.00
+  Trade discount               -1599.50
+  Net price                    14395.50
+  Delivery                       150.00
+  VAT 20%                       2909.10
+  Registration fee                55.00
+  ==============================================
+  TOTAL                        17509.60
+
+  Confirm sale (Y/N)? 
+  Invoice 50233 created.
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.3                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                 Add Customer
+==============================================================
+
+  Name   :   Phone  :   Email  :   Trade customer (Y/N)? 
+  Customer 2009 added.
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.3                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: 
+  Goodbye.

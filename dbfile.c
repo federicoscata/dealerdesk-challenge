@@ -18,11 +18,29 @@ static void cpy(char *d, const char *s, int n)
     d[n - 1] = 0;
 }
 
+static char *next_field(char **cur)
+{
+    char *start = *cur;
+    char *bar;
+
+    if (start == NULL)
+        return NULL;
+    bar = strchr(start, '|');
+    if (bar) {
+        *bar = 0;
+        *cur = bar + 1;
+    } else {
+        *cur = NULL;
+    }
+    return start;
+}
+
 static void load_stock(void)
 {
     FILE *f;
     char line[512];
     char *t;
+    char *cur;
     VEHICLE *v;
 
     nveh = 0;
@@ -34,25 +52,26 @@ static void load_stock(void)
         if (line[0] == 0 || line[0] == '#')
             continue;
         v = &veh[nveh];
-        t = strtok(line, "|");
-        if (!t)
+        cur = line + strspn(line, "|");
+        if (*cur == 0)
             continue;
+        t = next_field(&cur);
         v->id = atoi(t);
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         cpy(v->plate, t, sizeof v->plate);
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         cpy(v->make, t, sizeof v->make);
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         cpy(v->model, t, sizeof v->model);
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         v->year = t ? atoi(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         v->mileage = t ? atol(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         v->cost = t ? atof(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         v->price = t ? atof(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         v->status = t ? atoi(t) : 0;
         nveh++;
     }
@@ -64,6 +83,7 @@ static void load_customers(void)
     FILE *f;
     char line[512];
     char *t;
+    char *cur;
     CUSTOMER *c;
 
     ncust = 0;
@@ -75,18 +95,19 @@ static void load_customers(void)
         if (line[0] == 0 || line[0] == '#')
             continue;
         c = &cust[ncust];
-        t = strtok(line, "|");
-        if (!t)
+        cur = line + strspn(line, "|");
+        if (*cur == 0)
             continue;
+        t = next_field(&cur);
         c->id = atoi(t);
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         cpy(c->name, t, sizeof c->name);
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         cpy(c->phone, t, sizeof c->phone);
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         cpy(c->email, t, sizeof c->email);
-        t = strtok(NULL, "|");
-        c->type = t ? t[0] : 'R';
+        t = next_field(&cur);
+        c->type = (t && t[0]) ? t[0] : 'R';
         ncust++;
     }
     fclose(f);
@@ -97,6 +118,7 @@ static void load_invoices(void)
     FILE *f;
     char line[512];
     char *t;
+    char *cur;
     INVOICE *i;
 
     ninv = 0;
@@ -108,29 +130,30 @@ static void load_invoices(void)
         if (line[0] == 0 || line[0] == '#')
             continue;
         i = &inv[ninv];
-        t = strtok(line, "|");
-        if (!t)
+        cur = line + strspn(line, "|");
+        if (*cur == 0)
             continue;
+        t = next_field(&cur);
         i->no = atoi(t);
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         cpy(i->date, t, sizeof i->date);
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         i->veh_id = t ? atoi(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         i->cust_id = t ? atoi(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         i->list = t ? atof(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         i->disc = t ? atof(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         i->net = t ? atof(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         i->vat = t ? atof(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         i->fees = t ? atof(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         i->tradein = t ? atof(t) : 0;
-        t = strtok(NULL, "|");
+        t = next_field(&cur);
         i->total = t ? atof(t) : 0;
         ninv++;
     }
