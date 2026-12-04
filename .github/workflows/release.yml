@@ -1,0 +1,64 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Test, build and publish ${{ github.ref_name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Version in the code matches the tag
+        run: |
+          if ! grep -qF "\"${GITHUB_REF_NAME}\"" version.h; then
+            echo "::error::version.h DD_VERSION does not match tag ${GITHUB_REF_NAME}"
+            exit 1
+          fi
+
+      - name: All tests, including the rollback test
+        run: |
+          make WERROR=1 test
+          make WERROR=1 test-rollback
+
+      - name: Linux binary
+        run: |
+          make clean
+          make WERROR=1 all
+          mkdir -p dist && cp dealerdesk "dist/dealerdesk-${GITHUB_REF_NAME}-linux-x86_64"
+
+      - name: Windows binary (mingw-w64, 32-bit)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-mingw-w64-i686
+          make clean
+          make CC=i686-w64-mingw32-gcc WERROR=1 all
+          cp dealerdesk.exe "dist/dealerdesk-${GITHUB_REF_NAME}-windows-i686.exe"
+
+      - name: Release notes from CHANGELOG.md
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v head="## [$version]" '
+            index($0, head) == 1     { found = 1; next }
+            found && /^## /          { exit }
+            found                    { print }
+          ' CHANGELOG.md > dist/notes.md
+          test -s dist/notes.md
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          gh release create "$GITHUB_REF_NAME"
+          --title "DealerDesk $GITHUB_REF_NAME"
+          --notes-file dist/notes.md
+          "dist/dealerdesk-${GITHUB_REF_NAME}-linux-x86_64"
+          "dist/dealerdesk-${GITHUB_REF_NAME}-windows-i686.exe"
