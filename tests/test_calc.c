@@ -140,6 +140,73 @@ static void test_tradein_not_rounded(void)
     CHECK_MONEY("18194.44", q.total);
 }
 
+/* TICKET-142, design 7.2: Greenway Taxis, list 10495.00, salesman 2% */
+static void test_fleet_greenway(void)
+{
+    QUOTE q;
+
+    calc_quote(&q, 10495.00, 'F', 2, 0);
+    CHECK_MONEY("419.80", q.fleet_disc);
+    CHECK_MONEY("0.00", q.trade_disc);
+    CHECK_MONEY("201.50", q.disc);
+    CHECK_MONEY("9873.70", q.net);
+    CHECK_MONEY("2004.74", q.vat);
+    CHECK_MONEY("12083.44", q.total);
+}
+
+/* TICKET-142: fleet discount alone, fees not discounted */
+static void test_fleet_no_salesman(void)
+{
+    QUOTE q;
+
+    calc_quote(&q, 10495.00, 'F', 0, 0);
+    CHECK_MONEY("419.80", q.fleet_disc);
+    CHECK_MONEY("10075.20", q.net);
+    CHECK_MONEY("150.00", q.delivery);
+    CHECK_MONEY("55.00", q.reg_fee);
+    CHECK_MONEY("2045.04", q.vat);
+    CHECK_MONEY("12325.24", q.total);
+}
+
+/* design 7.1: trade and fleet are mutually exclusive */
+static void test_trade_never_fleet(void)
+{
+    QUOTE q;
+
+    calc_quote(&q, 13495.00, 'T', 0, 0);
+    CHECK_MONEY("0.00", q.fleet_disc);
+    CHECK_MONEY("1349.50", q.trade_disc);
+    CHECK_MONEY("14809.60", q.total);
+}
+
+/* only upper-case 'T' and 'F' carry a customer discount */
+static void test_odd_types_no_discounts(void)
+{
+    static const char types[] = { 'R', 't', 'f', 'X' };
+    QUOTE q;
+    int i;
+
+    for (i = 0; i < (int)sizeof types; i++) {
+        calc_quote(&q, 10495.00, types[i], 0, 0);
+        CHECK_MONEY("0.00", q.trade_disc);
+        CHECK_MONEY("0.00", q.fleet_disc);
+        CHECK_MONEY("12829.00", q.total);
+    }
+}
+
+/* TICKET-142: salesman cap and trade-in behave as for retail */
+static void test_fleet_cap_and_tradein(void)
+{
+    QUOTE q;
+
+    calc_quote(&q, 10495.00, 'F', 15.01, 1000);
+    CHECK_MONEY("15.00", q.disc_pct);
+    CHECK_MONEY("1511.28", q.disc);
+    CHECK_MONEY("8563.92", q.net);
+    CHECK_MONEY("1742.78", q.vat);
+    CHECK_MONEY("9511.70", q.total);
+}
+
 int main(void)
 {
     test_invoice_50230();
@@ -151,6 +218,11 @@ int main(void)
     test_half_penny_rounds_up();
     test_only_upper_t_is_trade();
     test_tradein_not_rounded();
+    test_fleet_greenway();
+    test_fleet_no_salesman();
+    test_trade_never_fleet();
+    test_odd_types_no_discounts();
+    test_fleet_cap_and_tradein();
 
     printf("unit: %d checks, %d failed\n", checks, failures);
     return failures == 0 ? 0 : 1;
