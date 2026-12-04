@@ -6,6 +6,7 @@ DEALERDESK v2.4
 Dealer management for the showroom: stock, customers, quotes and invoices.
 
 What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
+How and why this version was built is in [NOTES.md](NOTES.md).
 
 
 QUICK START (Linux, macOS, or WSL on Windows)
