@@ -14,13 +14,16 @@ HDRS = globals.h calc.h dbfile.h screen.h
 
 all: dealerdesk
 
-dealerdesk: $(SRCS) $(HDRS)
+dealerdesk: $(SRCS) $(HDRS) Makefile
 	$(CC) $(CFLAGS) $(WERROR_FLAGS) $(CFLAGS_EXTRA) -o $@ $(SRCS) $(LDLIBS)
 
 test: test-unit test-golden
 
-test-unit:
-	@echo "test-unit: not implemented yet"
+test-unit: tests/test_calc
+	./tests/test_calc
+
+tests/test_calc: tests/test_calc.c calc.c calc.h Makefile
+	$(CC) $(CFLAGS) $(WERROR_FLAGS) $(CFLAGS_EXTRA) -o $@ tests/test_calc.c calc.c $(LDLIBS)
 
 test-golden: dealerdesk
 	bash tests/golden/run.sh
@@ -32,4 +35,4 @@ test-rollback:
 	@echo "test-rollback: not implemented yet"
 
 clean:
-	rm -f dealerdesk dealerdesk.exe tests/test_calc
+	rm -f dealerdesk dealerdesk.exe tests/test_calc tests/test_calc.exe

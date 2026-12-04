@@ -1,4 +1,5 @@
 /dealerdesk
 /dealerdesk.exe
 tests/test_calc
+tests/test_calc.exe
 /tmp-*
