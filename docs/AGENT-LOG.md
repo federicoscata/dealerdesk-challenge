@@ -60,10 +60,38 @@ it was caught, what changed, and how to stop it happening again.
 - **Prevention:** this is the review gate working as designed on its first
   run; it stays mandatory before every commit.
 
+## 5. Two scenarios that were one on Windows
+
+- **What it said:** the agent generated golden scenarios `sale-confirm-y` and
+  `sale-confirm-Y` and reported 53 scenarios recorded.
+- **How it was caught:** the `quality-reviewer` agent counted 52 and found
+  `sale-confirm-y` missing: on NTFS the two names are the same directory, so
+  the second overwrote the first. The `regression-checker` agent found a
+  second portability problem in the same round: an empty `expected/data/`
+  directory that git does not track, so the scenario would fail after a
+  clone.
+- **What changed:** scenarios renamed `sale-confirm-lower-y`,
+  `sale-confirm-upper-Y`, `sale-confirm-upper-Yes`; the runner only creates
+  `actual/data/` when the program leaves a `data/` directory.
+- **Prevention:** scenario names differ by more than letter case; review the
+  count of recorded scenarios against the list.
+
+## 6. A predicted difference that did not happen
+
+- **What it said:** during investigation the agent predicted that a price
+  entered with three decimals (10495.555) gives a different quote total
+  before and after a restart, because the file keeps two decimals.
+- **How it was caught:** the recorded golden scenario shows 12829.67 both
+  times: for this value the rounding falls on the same side.
+- **What changed:** the scenario stays, documenting the real behaviour; the
+  claim was not repeated in any document.
+- **Prevention:** the same rule as above: predictions are checked by running
+  them before they are written down as facts.
+
 ## Common root cause
 
-All four were reasoning stated as fact without running anything (there was
-no compiler yet at that point). The response is the rule "Verify, don't
+Entries 1-4 and 6 were reasoning stated as fact without running anything
+(there was no compiler yet for 1-4); entry 5 was a platform assumption. The response is the rule "Verify, don't
 infer" in `CLAUDE.md`, applied from now on, and a test for each case as the
 plan lands them: `.gitattributes` with byte-exact golden tests (Tasks 2-4),
 unit tests (Task 5), the rollback test (Task 12).
