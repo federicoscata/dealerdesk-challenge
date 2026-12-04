@@ -371,6 +371,7 @@ static void sell_vehicle(void)
     CUSTOMER *c;
     INVOICE *i;
     time_t now;
+    const char *today;
 
     header("Sell Vehicle");
     if (ninv >= MAX_INV) {
@@ -392,8 +393,13 @@ static void sell_vehicle(void)
     i = &inv[ninv];
     memset(i, 0, sizeof *i);
     i->no = next_inv_no++;
-    now = time(NULL);
-    strftime(i->date, sizeof i->date, "%Y-%m-%d", localtime(&now));
+    today = getenv("DEALERDESK_TODAY");
+    if (today != NULL && strlen(today) == sizeof i->date - 1) {
+        strcpy(i->date, today);
+    } else {
+        now = time(NULL);
+        strftime(i->date, sizeof i->date, "%Y-%m-%d", localtime(&now));
+    }
     i->veh_id = v->id;
     i->cust_id = c->id;
     i->list = q.list;
