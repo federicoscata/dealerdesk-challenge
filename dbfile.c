@@ -155,6 +155,8 @@ static void load_invoices(void)
         i->tradein = t ? atof(t) : 0;
         t = next_field(&cur);
         i->total = t ? atof(t) : 0;
+        t = next_field(&cur);
+        i->fleet = t ? atof(t) : 0;
         ninv++;
     }
     fclose(f);
@@ -229,11 +231,15 @@ void save_invoices(void)
         printf("  ERROR: cannot write invoices.dat\n");
         return;
     }
-    for (i = 0; i < ninv; i++)
-        fprintf(f, "%d|%s|%d|%d|%.2f|%.2f|%.2f|%.2f|%.2f|%.2f|%.2f\n",
+    for (i = 0; i < ninv; i++) {
+        fprintf(f, "%d|%s|%d|%d|%.2f|%.2f|%.2f|%.2f|%.2f|%.2f|%.2f",
                 inv[i].no, inv[i].date, inv[i].veh_id, inv[i].cust_id,
                 inv[i].list, inv[i].disc, inv[i].net, inv[i].vat,
                 inv[i].fees, inv[i].tradein, inv[i].total);
+        if (inv[i].fleet > 0)
+            fprintf(f, "|%.2f", inv[i].fleet);
+        fprintf(f, "\n");
+    }
     fclose(f);
 }
 

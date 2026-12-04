@@ -39,12 +39,13 @@ typedef struct {
     int    veh_id;
     int    cust_id;
     double list;
-    double disc;        /* all discounts together */
+    double disc;        /* all discounts together, fleet included */
     double net;
     double vat;
     double fees;
     double tradein;
     double total;
+    double fleet;       /* fleet part of disc, 0 if none */
 } INVOICE;
 
 extern VEHICLE  veh[MAX_VEH];

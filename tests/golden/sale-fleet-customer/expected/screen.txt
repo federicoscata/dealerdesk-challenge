@@ -64,7 +64,8 @@
   Vehicle  : BD68 KWP Volkswagen Golf 1.5 TSI Life
   ----------------------------------------------
   List price                   15995.00
-  Discounts                     -946.90
+  Discounts                     -307.10
+  Fleet discount                -639.80
   Net price                    15048.10
   Fees                           205.00
   VAT                           3039.62
