@@ -24,9 +24,10 @@ CFLAGS_EXTRA, run `make clean` first.
     make test-rollback    prove the original binary still reads and keeps new data
     make rollback-update  re-record the rollback snapshots (only on purpose)
 
-Never edit files under `tests/golden/*/expected/` by hand, except where the
-plan explicitly says so. Re-record them with `make golden-update` and review
-the diff.
+Never edit files under `tests/golden/*/expected/` by hand, except the wrong
+lines of a new `KNOWN_FAILURE` scenario (see the golden-scenario skill).
+Re-record a scenario with `bash tests/golden/run.sh --update <name>` and
+review the diff; `make golden-update` re-records all of them.
 
 ## Rules
 
@@ -86,6 +87,14 @@ Every claim about code, data or numbers that goes into a commit message,
 7. Push to `origin`. Part 1 goes to `main`; TICKET-142 goes through branch
    `ticket-142` and a pull request in this repository. Tags only with explicit
    approval.
+
+## Helpers
+
+- `/ship-change [intended change]` (`.claude/commands/ship-change.md`) runs
+  steps 3-7 of the workflow above and drafts the commit.
+- The `golden-scenario` skill (`.claude/skills/golden-scenario/SKILL.md`)
+  explains how to add, record and check a golden scenario.
+- `AGENTS.md` and `.github/copilot-instructions.md` point other tools here.
 
 ## Where decisions go
 

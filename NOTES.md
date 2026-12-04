@@ -49,8 +49,12 @@ has. Three tools for a 1,000-line program would not have been adopted.
 
 ## How I worked with the agent
 
-I used Claude Code. Everything agent-related is in the repo: `CLAUDE.md` (rules
-and workflow) and two review agents in `.claude/agents/`.
+I used Claude Code. The setup I worked with is in the repo: `CLAUDE.md` (rules
+and workflow) and two review agents in `.claude/agents/`. At the end I turned
+what I had done by hand into helpers for whoever works on the repo next: a
+`/ship-change` command for the commit gate, a `golden-scenario` skill (a fresh
+agent added two scenarios using only it; its gaps were fixed), and
+`AGENTS.md` / `.github/copilot-instructions.md` for other tools.
 
 - **Decisions stayed with me.** The agent proposed options with a
   recommendation; I chose, one decision at a time. Each decision is a row in
