@@ -1,5 +1,5 @@
 [2J[H==============================================================
-  DEALERDESK v2.3                                    Main Menu
+  DEALERDESK v2.4                                    Main Menu
 ==============================================================
 
   1. Stock
@@ -11,7 +11,7 @@
   0. Exit
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                    Customers
+  DEALERDESK v2.4                                    Customers
 ==============================================================
 
   1. List customers
@@ -20,7 +20,7 @@
   0. Back
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                    Customers
+  DEALERDESK v2.4                                    Customers
 ==============================================================
 
   ID    NAME                       PHONE          EMAIL                        TYPE
@@ -38,7 +38,7 @@
   9 customer(s)
 
   Press ENTER to continue...[2J[H==============================================================
-  DEALERDESK v2.3                                    Customers
+  DEALERDESK v2.4                                    Customers
 ==============================================================
 
   1. List customers
@@ -47,7 +47,7 @@
   0. Back
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                    Main Menu
+  DEALERDESK v2.4                                    Main Menu
 ==============================================================
 
   1. Stock
@@ -59,7 +59,7 @@
   0. Exit
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                        Stock
+  DEALERDESK v2.4                                        Stock
 ==============================================================
 
   1. List stock
@@ -71,7 +71,7 @@
   0. Back
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                 All Vehicles
+  DEALERDESK v2.4                                 All Vehicles
 ==============================================================
 
   ID    PLATE      MAKE         MODEL                  YEAR    MILES      PRICE  STATUS
@@ -93,7 +93,7 @@
   13 vehicle(s)
 
   Press ENTER to continue...[2J[H==============================================================
-  DEALERDESK v2.3                                        Stock
+  DEALERDESK v2.4                                        Stock
 ==============================================================
 
   1. List stock
@@ -105,14 +105,14 @@
   0. Back
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                            Reserve / Release
+  DEALERDESK v2.4                            Reserve / Release
 ==============================================================
 
   Vehicle ID : 
   Vehicle 1050 is now RESERVED.
 
   Press ENTER to continue...[2J[H==============================================================
-  DEALERDESK v2.3                                        Stock
+  DEALERDESK v2.4                                        Stock
 ==============================================================
 
   1. List stock
@@ -124,7 +124,7 @@
   0. Back
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                    Main Menu
+  DEALERDESK v2.4                                    Main Menu
 ==============================================================
 
   1. Stock
@@ -136,7 +136,7 @@
   0. Exit
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                     Invoices
+  DEALERDESK v2.4                                     Invoices
 ==============================================================
 
   1. List invoices
@@ -144,7 +144,7 @@
   0. Back
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                     Invoices
+  DEALERDESK v2.4                                     Invoices
 ==============================================================
 
   NO     DATE       VEH    CUSTOMER                          TOTAL
@@ -157,7 +157,7 @@
   4 invoice(s)
 
   Press ENTER to continue...[2J[H==============================================================
-  DEALERDESK v2.3                                     Invoices
+  DEALERDESK v2.4                                     Invoices
 ==============================================================
 
   1. List invoices
@@ -165,7 +165,7 @@
   0. Back
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                 View Invoice
+  DEALERDESK v2.4                                 View Invoice
 ==============================================================
 
   Invoice no : 
@@ -183,7 +183,7 @@
   TOTAL                        13429.00
 
   Press ENTER to continue...[2J[H==============================================================
-  DEALERDESK v2.3                                     Invoices
+  DEALERDESK v2.4                                     Invoices
 ==============================================================
 
   1. List invoices
@@ -191,7 +191,7 @@
   0. Back
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                    Main Menu
+  DEALERDESK v2.4                                    Main Menu
 ==============================================================
 
   1. Stock
@@ -203,7 +203,7 @@
   0. Exit
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                        Quote
+  DEALERDESK v2.4                                        Quote
 ==============================================================
 
   Vehicle ID  :   Customer ID :   Discount %  :   Trade-in    : 
@@ -222,7 +222,7 @@
   TOTAL                         1855.00
 
   Press ENTER to continue...[2J[H==============================================================
-  DEALERDESK v2.3                                    Main Menu
+  DEALERDESK v2.4                                    Main Menu
 ==============================================================
 
   1. Stock
@@ -234,7 +234,7 @@
   0. Exit
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                 Sell Vehicle
+  DEALERDESK v2.4                                 Sell Vehicle
 ==============================================================
 
   Vehicle ID  :   Customer ID :   Discount %  :   Trade-in    : 
@@ -256,7 +256,7 @@
   Invoice 50233 created.
 
   Press ENTER to continue...[2J[H==============================================================
-  DEALERDESK v2.3                                    Main Menu
+  DEALERDESK v2.4                                    Main Menu
 ==============================================================
 
   1. Stock
@@ -268,7 +268,7 @@
   0. Exit
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                    Customers
+  DEALERDESK v2.4                                    Customers
 ==============================================================
 
   1. List customers
@@ -277,14 +277,14 @@
   0. Back
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                 Add Customer
+  DEALERDESK v2.4                                 Add Customer
 ==============================================================
 
   Name   :   Phone  :   Email  :   Trade customer (Y/N)? 
   Customer 2009 added.
 
   Press ENTER to continue...[2J[H==============================================================
-  DEALERDESK v2.3                                    Customers
+  DEALERDESK v2.4                                    Customers
 ==============================================================
 
   1. List customers
@@ -293,7 +293,7 @@
   0. Back
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                    Main Menu
+  DEALERDESK v2.4                                    Main Menu
 ==============================================================
 
   1. Stock

@@ -1,5 +1,5 @@
 [2J[H==============================================================
-  DEALERDESK v2.3                                    Main Menu
+  DEALERDESK v2.4                                    Main Menu
 ==============================================================
 
   1. Stock
@@ -11,7 +11,7 @@
   0. Exit
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                 Sell Vehicle
+  DEALERDESK v2.4                                 Sell Vehicle
 ==============================================================
 
   Vehicle ID  :   Customer ID :   Discount %  :   Trade-in    : 
@@ -32,7 +32,7 @@
   Sale cancelled.
 
   Press ENTER to continue...[2J[H==============================================================
-  DEALERDESK v2.3                                    Main Menu
+  DEALERDESK v2.4                                    Main Menu
 ==============================================================
 
   1. Stock

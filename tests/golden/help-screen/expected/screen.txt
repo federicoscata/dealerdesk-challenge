@@ -1,5 +1,5 @@
 [2J[H==============================================================
-  DEALERDESK v2.3                                    Main Menu
+  DEALERDESK v2.4                                    Main Menu
 ==============================================================
 
   1. Stock
@@ -11,7 +11,7 @@
   0. Exit
 
   Option: [2J[H==============================================================
-  DEALERDESK v2.3                                         Help
+  DEALERDESK v2.4                                         Help
 ==============================================================
 
   DEALERDESK QUICK HELP
@@ -23,7 +23,7 @@
   - A sold vehicle cannot be reserved or sold again.
 
   Press ENTER to continue...[2J[H==============================================================
-  DEALERDESK v2.3                                    Main Menu
+  DEALERDESK v2.4                                    Main Menu
 ==============================================================
 
   1. Stock
