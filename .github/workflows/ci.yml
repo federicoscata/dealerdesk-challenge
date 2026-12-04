@@ -1,0 +1,61 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Build and test (${{ matrix.cc }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        cc: [gcc, clang]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Compiler version
+        run: ${{ matrix.cc }} --version
+      - name: Build and run all tests (C89, warnings as errors)
+        run: make CC=${{ matrix.cc }} WERROR=1 test
+
+  sanitizers:
+    name: Tests under AddressSanitizer and UBSan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ASAN_OPTIONS: log_path=/tmp/san/asan
+      UBSAN_OPTIONS: print_stacktrace=1:log_path=/tmp/san/ubsan
+    steps:
+      - uses: actions/checkout@v7
+      - name: Prepare sanitizer log directory
+        run: mkdir -p /tmp/san
+      - name: Build and run all tests with sanitizers
+        run: >
+          make CC=clang WERROR=1
+          CFLAGS_EXTRA="-fsanitize=address,undefined -fno-omit-frame-pointer -fno-sanitize-recover=all"
+          test
+      - name: Show sanitizer reports
+        if: failure()
+        run: cat /tmp/san/* 2>/dev/null || echo "no sanitizer report written"
+
+  windows-binary:
+    name: Windows binary (mingw-w64, 32-bit)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install mingw-w64
+        run: sudo apt-get update && sudo apt-get install -y gcc-mingw-w64-i686
+      - name: Build dealerdesk.exe
+        run: make CC=i686-w64-mingw32-gcc WERROR=1 all
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dealerdesk-windows-i686
+          path: dealerdesk.exe
+          if-no-files-found: error
