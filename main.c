@@ -251,6 +251,8 @@ static void add_customer(void)
     read_line("  Phone  : ", c.phone, sizeof c.phone);
     read_line("  Email  : ", c.email, sizeof c.email);
     c.type = confirm("  Trade customer (Y/N)? ") ? 'T' : 'R';
+    if (c.type == 'R' && confirm("  Fleet customer (Y/N)? "))
+        c.type = 'F';
 
     if (c.name[0] == 0) {
         printf("\n  Name is required.\n");
@@ -283,6 +285,25 @@ static void find_customer(void)
     pause_enter();
 }
 
+static void toggle_fleet(void)
+{
+    CUSTOMER *c;
+
+    header("Fleet / Retail Customer");
+    c = find_cust(read_int("  Customer ID : "));
+    if (!c) {
+        printf("\n  Customer not found.\n");
+    } else if (c->type == 'T') {
+        printf("\n  Customer is a trade customer.\n");
+    } else {
+        c->type = (c->type == 'F') ? 'R' : 'F';
+        save_customers();
+        printf("\n  Customer %d is now %s.\n", c->id,
+               c->type == 'F' ? "FLEET" : "RETAIL");
+    }
+    pause_enter();
+}
+
 static void customer_menu(void)
 {
     int opt;
@@ -292,12 +313,14 @@ static void customer_menu(void)
         printf("  1. List customers\n");
         printf("  2. Add customer\n");
         printf("  3. Find customer\n");
+        printf("  4. Fleet / retail customer\n");
         printf("  0. Back\n\n");
         opt = read_int("  Option: ");
         switch (opt) {
         case 1: list_customers(); break;
         case 2: add_customer(); break;
         case 3: find_customer(); break;
+        case 4: toggle_fleet(); break;
         case 0: return;
         default:
             printf("  Invalid option\n");

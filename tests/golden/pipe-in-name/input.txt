@@ -4,6 +4,7 @@ A|B
 0100
 e@example.com
 N
+N
 
 1
 
