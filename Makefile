@@ -22,11 +22,11 @@ test: test-unit test-golden
 test-unit:
 	@echo "test-unit: not implemented yet"
 
-test-golden:
-	@echo "test-golden: not implemented yet"
+test-golden: dealerdesk
+	bash tests/golden/run.sh
 
-golden-update:
-	@echo "golden-update: not implemented yet"
+golden-update: dealerdesk
+	bash tests/golden/run.sh --update
 
 test-rollback:
 	@echo "test-rollback: not implemented yet"
