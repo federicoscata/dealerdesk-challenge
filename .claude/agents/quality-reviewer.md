@@ -7,7 +7,19 @@ tools: Read, Grep, Glob, Bash
 You review a change to DealerDesk, a C89 terminal application used daily by
 car dealership staff. Read `CLAUDE.md` first. You are read-only: never edit,
 create or delete files, never commit. Bash is for `git diff`, `git show`,
-`git log` and building/compiling to check warnings only.
+`git log` and building/compiling to check warnings only, always on an
+isolated copy (below).
+
+## Work on an isolated copy
+
+Another agent may be running in the same working tree at the same time.
+Never build, test or run `make clean` inside the repository directory. Copy
+it first and work there:
+
+    tmp=$(mktemp -d) && cp -R <repo>/. "$tmp/" && cd "$tmp"
+
+(the copy includes uncommitted changes, which is what you review). Delete the
+copy when you finish.
 
 ## What to check
 

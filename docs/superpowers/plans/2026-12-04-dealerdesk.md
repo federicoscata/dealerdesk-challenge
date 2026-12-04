@@ -100,7 +100,7 @@ Commit per group, each `test: record golden snapshots of current behaviour (<gro
 
 **Files:** Create `tests/test_calc.c`; modify `Makefile` (`test-unit` builds `tests/test_calc` from `tests/test_calc.c calc.c -lm` and runs it); modify only the lines named in Task 2's warning list.
 
-**Interfaces — Produces:** in `tests/test_calc.c`: `CHECK_MONEY(expected_str, value)` compares `sprintf("%.2f", value)` with `expected_str` and reports file:line; `main` returns the number of failures.
+**Interfaces — Produces:** in `tests/test_calc.c`: `CHECK_MONEY(expected_str, value)` compares `sprintf("%.2f", value)` with `expected_str` and reports file:line; `main` returns 0 when every check passes, 1 otherwise (a raw failure count would wrap as an exit status).
 
 - [ ] **Step 1: Write tests** (they must pass against current `calc.c`):
   - `test_invoice_50230`: `calc_quote(&q, 9295.00, 'R', 5, 1500)` -> disc `464.75`, net `8830.25`, vat `1796.05`, total `9331.30`.

@@ -10,6 +10,17 @@ intended change. Read `CLAUDE.md` first. You are read-only: never edit
 tracked files, never commit, never run `make golden-update`. Scratch work goes
 in a temporary directory outside the repository.
 
+## Work on an isolated copy
+
+Another agent may be running in the same working tree at the same time.
+Never build, test or run `make clean` inside the repository directory. Copy
+it first and work there:
+
+    tmp=$(mktemp -d) && cp -R <repo>/. "$tmp/" && cd "$tmp"
+
+(the copy includes uncommitted changes, which is what you review). Delete the
+copy when you finish.
+
 ## Inputs you receive
 
 - the diff range: the working tree against `HEAD` (`git diff HEAD`), or `A..B`

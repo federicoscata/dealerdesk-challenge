@@ -88,6 +88,18 @@ it was caught, what changed, and how to stop it happening again.
 - **Prevention:** the same rule as above: predictions are checked by running
   them before they are written down as facts.
 
+## 7. Two review agents in one working tree
+
+- **What happened:** the `quality-reviewer` and `regression-checker` agents
+  ran in parallel in the same working tree; one ran `make clean` while the
+  other was running the golden tests, which then failed with "exited with
+  status 127" (binary missing).
+- **How it was caught:** the `regression-checker` agent noticed the
+  impossible failures and redid its checks on an isolated copy in `/tmp`.
+- **What changed:** both agent definitions now require working on an
+  isolated copy and never building or cleaning inside the repository.
+- **Prevention:** parallel agents never share a working directory.
+
 ## Common root cause
 
 Entries 1-4 and 6 were reasoning stated as fact without running anything
