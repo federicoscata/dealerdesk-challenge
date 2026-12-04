@@ -1,0 +1,46 @@
+[2J[H==============================================================
+  DEALERDESK v2.4                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                        Quote
+==============================================================
+
+  Vehicle ID  :   Customer ID :   Discount %  :   Trade-in    : 
+  QUOTATION (valid 7 days)
+  ----------------------------------------------
+  Customer : Greenway Taxis (Fleet)
+  Vehicle  : BD68 KWP Volkswagen Golf 1.5 TSI Life
+  ----------------------------------------------
+  List price                   15995.00
+  Fleet discount                -639.80
+  Discount ( 2.0%)              -307.10
+  Net price                    15048.10
+  Delivery                       150.00
+  VAT 20%                       3039.62
+  Registration fee                55.00
+  ==============================================
+  TOTAL                        18292.72
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.4                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: 
+  Goodbye.

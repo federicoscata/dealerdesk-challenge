@@ -17,10 +17,11 @@
   Vehicle ID  :   Customer ID :   Discount %  :   Trade-in    : 
   INVOICE PREVIEW
   ----------------------------------------------
-  Customer : Greenway Taxis (Retail)
+  Customer : Greenway Taxis (Fleet)
   Vehicle  : BD68 KWP Volkswagen Golf 1.5 TSI Life
   ----------------------------------------------
   List price                   15995.00
+  Fleet discount                -639.80
   Discount ( 2.0%)              -307.10
   Net price                    15048.10
   Delivery                       150.00
