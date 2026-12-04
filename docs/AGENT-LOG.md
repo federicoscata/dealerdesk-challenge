@@ -126,6 +126,16 @@ it was caught, what changed, and how to stop it happening again.
   and pinned by a check in `make test-rollback`.
 - **Prevention:** rollback fixtures include records with empty fields.
 
+## 10. "The same four sources as always"
+
+- **What it said:** the rewritten README described the build as using "the
+  same four sources as always".
+- **How it was caught:** the review agent checked every factual sentence of
+  the new docs against git: in 2014 the sources were main.c, dbfile.c,
+  screen.c and report.c; calc.c arrived in 2015.
+- **What changed:** the README names the sources instead.
+- **Prevention:** documentation gets the same claim-by-claim check as code.
+
 ## Common root cause
 
 Entries 1-4 and 6 were reasoning stated as fact without running anything

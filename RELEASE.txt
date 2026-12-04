@@ -1,6 +1,37 @@
 HOW TO RELEASE DEALERDESK
 =========================
 
+Since 2.4 every release is tested and built by GitHub Actions. Which binary
+goes to the showrooms:
+
+  Linux   the binary attached to the GitHub release.
+  Windows still the Borland build from the old build PC, until the mingw
+          binary attached to the release has been checked against it on the
+          showroom machines. Until then the mingw binary is for testing.
+
+1. Make sure main is green on GitHub (Actions -> CI).
+2. Set the version in version.h (DD_VERSION) and add the release to
+   CHANGELOG.md, including a "Note for the showrooms" if staff must change
+   anything they do. Commit, push, wait for CI to be green.
+3. Tag the commit and push the tag:
+
+       git tag v2.4
+       git push origin v2.4
+
+   The "Release" workflow runs every test (including the rollback test
+   against the original 2.3 program), builds the Linux and the 32-bit
+   Windows binary and publishes a GitHub release with both binaries and the
+   CHANGELOG section of that version.
+4. On \\fileserver01\apps\dealerdesk\ rename dealerdesk to dealerdesk.old
+5. Copy the new binary there (see the top of this file for which one).
+6. Email the showrooms the "Note for the showrooms" from the CHANGELOG.
+7. If something breaks, copy dealerdesk.old back. Data written by the new
+   version stays readable by the old one (see CHANGELOG, Rollback).
+
+
+MANUAL FALLBACK (the process up to 2.3)
+---------------------------------------
+
 1. Build on your machine (see README)
 2. Test it a bit: add a car, do a quote, sell a car, check the invoice looks right.
    PUT THE DATA FILES BACK AFTERWARDS!!
