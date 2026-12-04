@@ -98,6 +98,11 @@ it was caught, what changed, and how to stop it happening again.
   impossible failures and redid its checks on an isolated copy in `/tmp`.
 - **What changed:** both agent definitions now require working on an
   isolated copy and never building or cleaning inside the repository.
+- **It happened again in a different way** (plan Task 6): a review agent
+  passed `cd "$tmp"` through `wsl -- bash -c "..."`; the outer shell expanded
+  `$tmp` to nothing and `make clean` ran in the repository. No tracked file
+  changed. The agent definitions now require running commands from a script
+  file inside the copy.
 - **Prevention:** parallel agents never share a working directory.
 
 ## Common root cause

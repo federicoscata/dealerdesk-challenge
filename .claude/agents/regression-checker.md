@@ -21,6 +21,12 @@ it first and work there:
 (the copy includes uncommitted changes, which is what you review). Delete the
 copy when you finish.
 
+Put the commands in a script file inside the copy and run it with
+`bash <script>`. When a wrapper starts the shell for you (for example
+`wsl -- bash -c "..."` from Windows), never inline `$variables` or multi-line
+commands in that string: the outer shell expands them first, `cd "$tmp"`
+becomes `cd ""`, and the commands run in the repository instead.
+
 ## Inputs you receive
 
 - the diff range: the working tree against `HEAD` (`git diff HEAD`), or `A..B`
