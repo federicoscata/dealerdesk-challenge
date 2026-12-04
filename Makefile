@@ -10,7 +10,7 @@ endif
 SRCS = main.c calc.c dbfile.c screen.c
 HDRS = globals.h calc.h dbfile.h screen.h version.h
 
-.PHONY: all test test-unit test-golden golden-update test-rollback clean
+.PHONY: all test test-unit test-golden golden-update test-rollback rollback-update clean
 
 all: dealerdesk
 
@@ -31,8 +31,11 @@ test-golden: dealerdesk
 golden-update: dealerdesk
 	bash tests/golden/run.sh --update
 
-test-rollback:
-	@echo "test-rollback: not implemented yet"
+test-rollback: dealerdesk
+	bash tests/rollback/run.sh
+
+rollback-update: dealerdesk
+	bash tests/rollback/run.sh --update
 
 clean:
 	rm -f dealerdesk dealerdesk.exe tests/test_calc tests/test_calc.exe

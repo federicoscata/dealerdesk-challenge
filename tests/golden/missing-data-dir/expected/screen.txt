@@ -62,13 +62,14 @@
   1. List customers
   2. Add customer
   3. Find customer
+  4. Fleet / retail customer
   0. Back
 
   Option: [2J[H==============================================================
   DEALERDESK v2.4                                 Add Customer
 ==============================================================
 
-  Name   :   Phone  :   Email  :   Trade customer (Y/N)?   ERROR: cannot write customers.dat
+  Name   :   Phone  :   Email  :   Trade customer (Y/N)?   Fleet customer (Y/N)?   ERROR: cannot write customers.dat
   ERROR: cannot write next_ids.dat
 
   Customer 2000 added.
@@ -80,6 +81,7 @@
   1. List customers
   2. Add customer
   3. Find customer
+  4. Fleet / retail customer
   0. Back
 
   Option: [2J[H==============================================================

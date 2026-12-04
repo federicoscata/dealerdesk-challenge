@@ -105,6 +105,27 @@ it was caught, what changed, and how to stop it happening again.
   file inside the copy.
 - **Prevention:** parallel agents never share a working directory.
 
+## 8. Mental arithmetic again, caught before running
+
+- **What it said:** a new fleet unit test (plan Task 9) expected a retail
+  total of 12828.00 for list 10495.00.
+- **How it was caught:** the "Verify, don't infer" rule: before running the
+  test, the value was recomputed with a script reproducing `calc_quote`:
+  12829.00.
+- **What changed:** the expected value, before the test ever ran.
+- **Prevention:** the rule worked as intended; it stays.
+
+## 9. A rollback guarantee stated without its exception
+
+- **What it said:** the docs said customer types survive the original
+  binary saving the data.
+- **How it was caught:** the final whole-branch review (fresh reviewer)
+  ran the original binary on a fleet customer with an empty email: its
+  loader shifts the fields and the type is lost.
+- **What changed:** the exception is documented (DECISIONS, design 7.1)
+  and pinned by a check in `make test-rollback`.
+- **Prevention:** rollback fixtures include records with empty fields.
+
 ## Common root cause
 
 Entries 1-4 and 6 were reasoning stated as fact without running anything

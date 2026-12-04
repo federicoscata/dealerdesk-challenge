@@ -17,13 +17,14 @@
   1. List customers
   2. Add customer
   3. Find customer
+  4. Fleet / retail customer
   0. Back
 
   Option: [2J[H==============================================================
   DEALERDESK v2.4                                 Add Customer
 ==============================================================
 
-  Name   :   Phone  :   Email  :   Trade customer (Y/N)? 
+  Name   :   Phone  :   Email  :   Trade customer (Y/N)?   Fleet customer (Y/N)? 
   Customer 2009 added.
 
   Press ENTER to continue...[2J[H==============================================================
@@ -33,6 +34,7 @@
   1. List customers
   2. Add customer
   3. Find customer
+  4. Fleet / retail customer
   0. Back
 
   Option: [2J[H==============================================================

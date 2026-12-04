@@ -1,0 +1,241 @@
+[2J[H==============================================================
+  DEALERDESK v2.4                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  4. Fleet / retail customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                    Customers
+==============================================================
+
+  ID    NAME                       PHONE          EMAIL                        TYPE
+  -----------------------------------------------------------------------------------
+  2001  Sarah Whitfield            07700 900412   s.whitfield@example.com      Retail
+  2002  Marlow Motors Ltd          01632 960118   buying@marlowmotors.example  Trade
+  2003  David Okafor               07700 900877   dokafor@example.net          Retail
+  2004  Hannah Price               07700 900233   hannah.price@example.org     Retail
+  2005  A1 Car Sales               01632 960455   trade@a1cars.example         Trade
+  2006  Tom Brennan                07700 900650   tbrennan@example.com         Retail
+  2007  Priya Nair                 07700 900931   priya.nair@example.net       Retail
+  2008  Greenway Taxis             01632 960702   fleet@greenwaytaxis.example  Fleet
+  2050  Fleet No Email             0100           F                            Retail
+  2009  Rollback Check             0100           rc@example.com               Retail
+
+  10 customer(s)
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.4                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  4. Fleet / retail customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                        Quote
+==============================================================
+
+  Vehicle ID  :   Customer ID :   Discount %  :   Trade-in    : 
+  QUOTATION (valid 7 days)
+  ----------------------------------------------
+  Customer : Greenway Taxis (Fleet)
+  Vehicle  : WR21 OLC Toyota Yaris 1.5 Hybrid Icon
+  ----------------------------------------------
+  List price                   16750.00
+  Fleet discount                -670.00
+  Net price                    16080.00
+  Delivery                       150.00
+  VAT 20%                       3246.00
+  Registration fee                55.00
+  ==============================================
+  TOTAL                        19531.00
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.4                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                     Invoices
+==============================================================
+
+  1. List invoices
+  2. View invoice
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                 View Invoice
+==============================================================
+
+  Invoice no : 
+  INVOICE 50233    Date: 2026-11-20
+  ----------------------------------------------
+  Customer : Greenway Taxis
+  Vehicle  : BD68 KWP Volkswagen Golf 1.5 TSI Life
+  ----------------------------------------------
+  List price                   15995.00
+  Discounts                     -946.90
+  Net price                    15048.10
+  Fees                           205.00
+  VAT                           3039.62
+  ==============================================
+  TOTAL                        18292.72
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.4                                     Invoices
+==============================================================
+
+  1. List invoices
+  2. View invoice
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                 View Invoice
+==============================================================
+
+  Invoice no : 
+  INVOICE 50234    Date: <today>
+  ----------------------------------------------
+  Customer : Sarah Whitfield
+  Vehicle  : ma17 zzt BMW 320d M Sport
+  ----------------------------------------------
+  List price                   15450.00
+  Discounts                       -0.00
+  Net price                    15450.00
+  Fees                           205.00
+  VAT                           3120.00
+  ==============================================
+  TOTAL                        18775.00
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.4                                     Invoices
+==============================================================
+
+  1. List invoices
+  2. View invoice
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  4. Fleet / retail customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                 Add Customer
+==============================================================
+
+  Name   :   Phone  :   Email  :   Trade customer (Y/N)?   Fleet customer (Y/N)? 
+  Customer 2010 added.
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.4                                    Customers
+==============================================================
+
+  1. List customers
+  2. Add customer
+  3. Find customer
+  4. Fleet / retail customer
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.4                                 Sell Vehicle
+==============================================================
+
+  Vehicle ID  :   Customer ID :   Discount %  :   Trade-in    : 
+  INVOICE PREVIEW
+  ----------------------------------------------
+  Customer : Greenway Taxis (Fleet)
+  Vehicle  : GJ19 VLA Skoda Octavia Estate 2.0 TDI SE
+  ----------------------------------------------
+  List price                   12750.00
+  Fleet discount                -510.00
+  Net price                    12240.00
+  Delivery                       150.00
+  VAT 20%                       2478.00
+  Registration fee                55.00
+  ==============================================
+  TOTAL                        14923.00
+
+  Confirm sale (Y/N)? 
+  Invoice 50235 created.
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.4                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: 
+  Goodbye.

@@ -47,16 +47,17 @@
   Vehicle ID  :   Customer ID :   Discount %  :   Trade-in    : 
   QUOTATION (valid 7 days)
   ----------------------------------------------
-  Customer : Letter F Customer (Retail)
+  Customer : Letter F Customer (Fleet)
   Vehicle  : BD68 KWP Volkswagen Golf 1.5 TSI Life
   ----------------------------------------------
   List price                   15995.00
-  Net price                    15995.00
+  Fleet discount                -639.80
+  Net price                    15355.20
   Delivery                       150.00
-  VAT 20%                       3229.00
+  VAT 20%                       3101.04
   Registration fee                55.00
   ==============================================
-  TOTAL                        19429.00
+  TOTAL                        18661.24
 
   Press ENTER to continue...[2J[H==============================================================
   DEALERDESK v2.4                                    Main Menu

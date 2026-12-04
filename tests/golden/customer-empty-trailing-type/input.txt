@@ -10,6 +10,7 @@ Save Trigger
 0100
 st@example.com
 N
+N
 
 1
 

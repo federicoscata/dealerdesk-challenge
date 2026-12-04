@@ -44,6 +44,17 @@ jobs:
         if: failure()
         run: cat /tmp/san/* 2>/dev/null || echo "no sanitizer report written"
 
+  rollback:
+    name: Rollback to the original binary keeps the data
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Original binary reads and saves data written by this version
+        run: make WERROR=1 test-rollback
+
   windows-binary:
     name: Windows binary (mingw-w64, 32-bit)
     runs-on: ubuntu-latest

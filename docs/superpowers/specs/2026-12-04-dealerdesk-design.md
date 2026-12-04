@@ -169,6 +169,9 @@ commit per step, message explains why.
   back only five, so after a rollback the first customer save would silently
   erase every fleet flag. A type value `'F'` (read in the code; proved by the rollback test) is read by today's binary as
   "not trade" (retail pricing, no crash) and written back unchanged (`%c`).
+  Exception (found in the final review): a customer with an empty phone or
+  email is still corrupted by the original binary's save, as before this
+  work, because its loader shifts the fields; the type is lost then.
 - Trade and fleet are **mutually exclusive by construction**. Trade customers
   buy to resell; fleet customers buy to use (consistent with the UK Supply of
   New Cars Order 2000 definition of fleet customer, which excludes dealers).
