@@ -19,6 +19,7 @@ Run from the repository root (Linux, macOS or WSL):
     make WERROR=1 test    the same, warnings as errors (what CI runs)
     make golden-update    re-record golden snapshots (only on purpose)
     make test-rollback    prove the original binary still reads and keeps new data
+    make rollback-update  re-record the rollback snapshots (only on purpose)
 
 Never edit files under `tests/golden/*/expected/` by hand, except where the
 plan explicitly says so. Re-record them with `make golden-update` and review
