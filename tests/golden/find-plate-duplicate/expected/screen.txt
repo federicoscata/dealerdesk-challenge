@@ -1,0 +1,67 @@
+[2J[H==============================================================
+  DEALERDESK v2.3                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                        Stock
+==============================================================
+
+  1. List stock
+  2. List all vehicles (incl. sold)
+  3. Add vehicle
+  4. Find by plate
+  5. Change price
+  6. Reserve / release vehicle
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                 Find Vehicle
+==============================================================
+
+  Plate : 
+  ID       : 1001
+  Vehicle  : Ford Fiesta 1.0 EcoBoost Zetec (2019)
+  Mileage  : 38210
+  Price    : 10495.00
+  Status   : SOLD
+
+  ID       : 1013
+  Vehicle  : Ford Ka 1.2 (2012)
+  Mileage  : 90000
+  Price    : 2500.00
+  Status   : IN STOCK
+
+  Press ENTER to continue...[2J[H==============================================================
+  DEALERDESK v2.3                                        Stock
+==============================================================
+
+  1. List stock
+  2. List all vehicles (incl. sold)
+  3. Add vehicle
+  4. Find by plate
+  5. Change price
+  6. Reserve / release vehicle
+  0. Back
+
+  Option: [2J[H==============================================================
+  DEALERDESK v2.3                                    Main Menu
+==============================================================
+
+  1. Stock
+  2. Customers
+  3. Quote
+  4. Sell vehicle
+  5. Invoices
+  9. Help
+  0. Exit
+
+  Option: 
+  Goodbye.
